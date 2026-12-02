@@ -1,0 +1,5 @@
+- Repository structure.
+- Branching conventions.
+- Commit message conventions.
+- Pull Request workflow.
+- Issue management process.
